@@ -14,7 +14,7 @@
   "bugs": {
     "url": "https://github.com/mevanabey/eslint-config/issues"
   },
-  "repository": "git@github.com:mevanabey/eslint-config.git",
+  "repository": "git+https://github.com/mevanabey/eslint-config.git",
   "main": "index.js",
   "license": "MIT",
   "peerDependencies": {
